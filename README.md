@@ -1,4 +1,4 @@
-## Denis Glazkov
+## Denis Glazov
 
 Go/C developer focused on **distributed systems, high-load backends, P2P, blockchain and performance**.
 
